@@ -2,7 +2,7 @@
 title: "Agentic AI for DevOps"
 draft: false
 cover:
-  image: img/img/ai-technology-human-interaction.jpg
+  image: img/ai-technology-human-interaction.jpg
   alt: 'ai-technology human interaction'
   caption: 'AI Agentic Agent'
 tags: ["html", "css"]
