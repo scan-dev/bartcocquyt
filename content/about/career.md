@@ -10,10 +10,14 @@ categories: ["about","tech","career"]
 ---
 ## VMLAB CONSULTING 2026
 
-Supporting security implementations from SecOps Audits
-Hosting and Selfhosting CI/CD Gitlab environment
-Building uniform cross-platform pipelines for provisioning 
-infrastructure on major CloudPlatforms (GCP/AWS/Azure)
+Supporting organizations with security implementing from
+SecOps Audits.
+Supporting and managing Self-hosted Gitlab instance and building
+uniform cross-cloudplatform pipelines for provisioning
+infrastructure on all major cloud platforms using DevOPs and
+GitOps principles.
+Building Secure Customized Containers with periodic vulnerability
+reports with Trivy. 
 
 ## ZF CLOUD PLATFORM DEVOPS ENGINEER 2021-2025
 
