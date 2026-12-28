@@ -1,5 +1,5 @@
 ---
-title: "First"
+title: "Linux First"
 date: 2026-06-10T14:56:39+02:00
 draft: false
 cover:
@@ -10,10 +10,7 @@ tags: ["html", "css"]
 categories: "tech"
 ---
 
-## First Post
+## Linux First
 
-Sample post for testing purposes.
-
-## Heading 1
 
 

@@ -8,6 +8,12 @@ cover:
 tags: ["about"]
 categories: ["about","tech","career"]
 ---
+## VMLAB CONSULTING 2026
+
+Supporting security implementations from SecOps Audits
+Hosting and Selfhosting CI/CD Gitlab environment
+Building uniform cross-platform pipelines for provisioning 
+infrastructure on major CloudPlatforms (GCP/AWS/Azure)
 
 ## ZF CLOUD PLATFORM DEVOPS ENGINEER 2021-2025
 
@@ -15,7 +21,7 @@ Supporting developer community within ZF by providing
 easy2use tooling for automated development, testing &
 deployment of microservices for the new ZF Global SCALAR
 cloud platform through an Backstage IDP platform “Infinity” 
-running all on AWS & K8S
+running for deploying global application on AWS & K8S in a Hub-spoke-achitecture
 
 ---
 
