@@ -1,3 +1,13 @@
+---
+title: "Understanding Internal Developer Platforms"
+draft: false
+cover:
+  image: img/cloud-automation.jpg
+  alt: 'Internal Developer Platform'
+  caption: 'IDP'
+tags: ["html", "css"]
+categories: "blog, learn"
+---
 # Understanding Internal Developer Platforms (IDPs)  
 *Your gateway to faster, safer, and more scalable software delivery.*
 
@@ -18,7 +28,7 @@ Key principles:
 | **Golden‑paths** | Pre‑defined, “best‑practice” workflows that developers can follow or opt out of. |
 | **Infrastructure‑as‑code** | Automation and auto‑generated documentation are first‑class citizens. |
 
-> ![Image 1: Understanding internal developer platforms](https://cloudomation.com/wp-content/uploads/2025/03/understanding-internal-developer-platforms-1024x833.png)
+> ![Image 1: Understanding internal developer platforms](../../static/img/understanding-IDP.png)
 
 ---
 
